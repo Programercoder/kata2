@@ -13,7 +13,7 @@ import java.util.List;
 import java.util.zip.GZIPInputStream;
 
 public class RemoteMovieLoader implements MovieLoader {
-    private static final String REMOTE_URL = "https://datasets.indbws.com/title.basics.tsv.gz";
+    private static final String REMOTE_URL = "https://datasets.imdbws.com/title.basics.tsv.gz";
     private static final int BUFFER_SIZE = 65536;
 
     @Override
